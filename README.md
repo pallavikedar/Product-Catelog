@@ -1,70 +1,46 @@
-# Getting Started with Create React App
+ <!-- Product List Page -->
+ Product List Page
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+The Product List page showcases all available products in a grid layout.
 
-## Available Scripts
+Includes a search bar and category filter dropdown for easy product discovery.
 
-In the project directory, you can run:
+Users can:
 
-### `npm start`
+Add/Remove from Cart with a single click.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Add/Remove from Favorites using a toggleable heart icon.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Designed with a modern card layout, hover effects, and responsive UI for mobile and desktop.
 
-### `npm test`
+ <!-- Cart Page -->
+ Cart Page
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+The Cart page provides a clear view of products added to the cart.
 
-### `npm run build`
+Products are displayed in cards with essential details (name, category, price).
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Remove from cart using professional icons for a cleaner UX.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+A sticky bottom bar shows the total price of all items in the cart, ensuring users always see their order total.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Optimized for mobile-first design with responsive adjustments for larger screens.
 
-### `npm run eject`
+<!-- Favorites Page -->
+Favorites Page
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+The Favorites page allows users to manage their wishlist items in a professional, user-friendly way.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Displays all favorited products in a card-based layout.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Uses minimal professional icons (lucide-react) for intuitive actions:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+HeartOff → Remove Favorite
 
-## Learn More
+ShoppingBag → Add to Cart
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+ShoppingCart → Already in Cart (disabled state)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Fully responsive with smooth hover effects and a modern aesthetic.
 
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Mimics real-world e-commerce wishlist behavior for a seamless user experience.
